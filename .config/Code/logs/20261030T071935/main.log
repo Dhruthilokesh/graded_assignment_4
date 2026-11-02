@@ -1,0 +1,12 @@
+2026-10-30 07:19:35.973 [info] update#setState idle
+2026-10-30 07:19:45.967 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:19:45.967 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:19:45.969 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:19:45.971 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:19:46.096 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:19:48.083 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 07:20:06.059 [info] update#setState checking for updates
+2026-10-30 07:20:06.065 [info] update#setState available for download
+2026-10-30 07:23:11.658 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 08:32:37.440 [info] Extension host with pid 2500 exited with code: 0, signal: unknown.
+2026-10-30 08:32:37.443 [error] [UtilityProcess id: 1, type: extensionHost, pid: 2500]: crashed with code 15 and reason 'killed'

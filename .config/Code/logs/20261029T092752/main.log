@@ -1,0 +1,13 @@
+2026-10-29 09:27:53.089 [info] update#setState idle
+2026-10-29 09:28:03.083 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:03.084 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:03.085 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:03.087 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:03.088 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:03.263 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:05.348 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 09:28:23.156 [info] update#setState checking for updates
+2026-10-29 09:28:23.162 [info] update#setState available for download
+2026-10-29 09:32:29.307 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 10:52:34.481 [error] [UtilityProcess type: shared-process, pid: 2183]: crashed with code 15 and reason 'killed'
+2026-10-29 10:52:34.484 [info] Extension host with pid 2229 exited with code: 0, signal: unknown.

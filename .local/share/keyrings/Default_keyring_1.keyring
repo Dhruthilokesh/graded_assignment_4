@@ -1,0 +1,54 @@
+[keyring]
+display-name=Default keyring
+ctime=1702637316
+mtime=0
+lock-on-idle=false
+lock-after=false
+
+[2]
+item-type=0
+display-name=MongoDB Compass/AtlasLoginOIDCPluginState
+secret=eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119
+mtime=1702637325
+ctime=1702637325
+
+[2:attribute0]
+name=account
+type=string
+value=AtlasLoginOIDCPluginState
+
+[2:attribute1]
+name=service
+type=string
+value=MongoDB Compass
+
+[2:attribute2]
+name=xdg:schema
+type=string
+value=org.freedesktop.Secret.Generic
+
+[1]
+item-type=0
+display-name=MongoDB Compass/Connections/9474d93a-b4c4-4bf3-8933-5827a64b1022
+secret={
+  "secrets": {
+    "oidcSerializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+  }
+}
+mtime=1702637316
+ctime=1702637316
+
+[1:attribute0]
+name=account
+type=string
+value=9474d93a-b4c4-4bf3-8933-5827a64b1022
+
+[1:attribute1]
+name=service
+type=string
+value=MongoDB Compass/Connections
+
+[1:attribute2]
+name=xdg:schema
+type=string
+value=org.freedesktop.Secret.Generic

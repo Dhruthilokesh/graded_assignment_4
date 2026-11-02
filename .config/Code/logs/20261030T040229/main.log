@@ -1,0 +1,11 @@
+2026-10-30 04:02:30.620 [info] update#setState idle
+2026-10-30 04:02:40.613 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:40.613 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:40.615 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:40.618 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:40.618 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:40.856 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:02:42.859 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-30 04:03:00.688 [info] update#setState checking for updates
+2026-10-30 04:03:00.695 [info] update#setState available for download
+2026-10-30 04:30:03.560 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.

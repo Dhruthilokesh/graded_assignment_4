@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<data grt_format="2.0">
+  <value _ptr_="0x560ac7541520" type="list" content-type="object" content-struct-name="db.mgmt.ServerInstance">
+    <value type="object" struct-name="db.mgmt.ServerInstance" id="fa08edcf-ad32-11ed-b042-c722ab89dcaa" struct-checksum="0x367436e2">
+      <link type="object" struct-name="db.mgmt.Connection" key="connection">fa08edd0-ad32-11ed-b042-c722ab89dcaa</link>
+      <value _ptr_="0x560ac79e4b40" type="dict" key="loginInfo"/>
+      <value _ptr_="0x560ac79e7340" type="dict" key="serverInfo">
+        <value type="int" key="setupPending">1</value>
+        <value type="string" key="sys.config.path"></value>
+        <value type="string" key="sys.config.section">mysqld</value>
+        <value type="string" key="sys.preset">Custom</value>
+        <value type="string" key="sys.system">Linux</value>
+      </value>
+      <value type="string" key="name">Local 3306</value>
+    </value>
+  </value>
+</data>

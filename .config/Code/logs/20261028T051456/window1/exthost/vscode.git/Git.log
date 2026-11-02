@@ -1,0 +1,6 @@
+2026-10-28 05:15:11.936 [info] Log level: Info
+2026-10-28 05:15:11.937 [info] Validating found git in: "git"
+2026-10-28 05:15:12.008 [info] Using git "2.25.1" from "git"
+2026-10-28 05:15:20.614 [info] > git rev-parse --show-toplevel [54ms]
+2026-10-28 05:24:48.206 [info] > git rev-parse --show-toplevel [2ms]
+2026-10-28 05:24:54.494 [info] > git rev-parse --show-toplevel [3ms]

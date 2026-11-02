@@ -1,0 +1,12 @@
+2026-10-30 04:02:43.778 [info] Test server listening.
+2026-10-30 04:02:43.778 [info] Python interpreter path: /bin/python3.10
+2026-10-30 04:02:46.021 [info] Starting Pylance language server.
+2026-10-30 04:30:03.690 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 04:30:12.489 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 04:31:45.530 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 04:31:53.828 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 04:34:09.246 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 05:07:39.552 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 05:07:48.916 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 05:08:09.792 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py
+2026-10-30 05:08:47.394 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/multiple_inheritance_example.py

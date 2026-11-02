@@ -1,0 +1,7 @@
+2026/10/29-17:11:49.361 808 Reusing MANIFEST /home/labuser/.config/google-chrome/Default/IndexedDB/https_chatgpt.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/29-17:11:49.361 808 Recovering log #3
+2026/10/29-17:11:49.373 808 Reusing old log /home/labuser/.config/google-chrome/Default/IndexedDB/https_chatgpt.com_0.indexeddb.leveldb/000003.log 
+2026/10/29-17:11:49.379 808 Level-0 table #5: started
+2026/10/29-17:11:49.382 808 Level-0 table #5: 2130 bytes OK
+2026/10/29-17:11:49.384 808 Delete type=0 #3
+2026/10/29-17:11:49.384 808 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

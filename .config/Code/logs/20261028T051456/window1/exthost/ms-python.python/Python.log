@@ -1,0 +1,9 @@
+2026-10-28 05:15:10.114 [info] Test server listening.
+2026-10-28 05:15:10.114 [info] Python interpreter path: /bin/python3.10
+2026-10-28 05:15:13.611 [info] Starting Pylance language server.
+2026-10-28 05:15:20.826 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py
+2026-10-28 05:15:43.693 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py
+2026-10-28 05:18:55.792 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py
+2026-10-28 05:19:20.763 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py
+2026-10-28 05:19:32.365 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py
+2026-10-28 05:27:27.005 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/day3.py

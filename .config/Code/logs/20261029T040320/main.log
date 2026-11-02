@@ -1,0 +1,13 @@
+2026-10-29 04:03:22.912 [info] update#setState idle
+2026-10-29 04:03:32.902 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.903 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.903 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.905 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.905 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.907 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:32.908 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:34.465 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:37.426 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-29 04:03:52.998 [info] update#setState checking for updates
+2026-10-29 04:03:53.007 [info] update#setState available for download
+2026-10-29 04:19:23.840 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.

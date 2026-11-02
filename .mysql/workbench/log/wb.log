@@ -1,0 +1,34 @@
+04:30:32 [INF][   WBContext UI]: Initializing workbench context UI with these values:
+	base dir: /usr/share/mysql-workbench
+	plugin path: /usr/lib/mysql-workbench/plugins
+	struct path: /usr/share/mysql-workbench/grt
+	module path: /usr/lib/mysql-workbench/modules
+	library path: /usr/share/mysql-workbench/libraries
+	user data dir: /home/labuser/.mysql/workbench
+	open at start: 
+	open type: 
+	run at startup: 
+	run type: 
+	Force SW rendering: No
+	Force OpenGL: No
+	quit when done: No
+04:30:32 [INF][      WBContext]: WbContext::init
+04:30:34 [INF][            WBA]: Looking for extension modules for WBA...
+04:30:34 [INF][            WBA]: 0 extension modules found
+04:30:34 [WRN][            grt]: /home/labuser/.mysql/workbench/server_instances.xml:15: link 'fa08ea70-ad32-11ed-b042-c722ab89dcaa' <object GrtObject> key=owner could not be resolved
+04:30:34 [INF][      WBContext]: System info:
+ 	MySQL Workbench Community (GPL) for Linux/Unix version 8.0.19 CE build 15713499 (64 bit)
+	Configuration Directory: /home/labuser/.mysql/workbench
+	Data Directory: /usr/share/mysql-workbench
+	Cairo Version: 1.16.0
+	OS: Ubuntu 20.04 x86_64
+	CPU: 4x Intel(R) Xeon(R) CPU @ 2.20GHz (2200.162MHz) - 15.63GiB RAM
+No video adapter info available
+	Distribution: Ubuntu 20.04.5 LTS
+
+	Fips mode enabled: no
+
+04:30:34 [WRN][       WBModule]: OS not found on supported OS list. OS string: 'Ubuntu 20.04 x86_64'
+04:30:36 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'root'@'localhost' (using password: NO)
+04:30:36 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'root'@'localhost' (using password: NO)
+04:30:39 [INF][SQL Editor Form]: Opened connection 'Local instance 3306' to (Ubuntu) version 8.0.32-0ubuntu0.20.04.2

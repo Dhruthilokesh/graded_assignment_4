@@ -1,0 +1,13 @@
+{
+  "connectionInfo": {
+    "id": "408be2a0-23d5-4e67-967e-a565eac7c8da",
+    "connectionOptions": {
+      "connectionString": "mongodb://localhost:27017/",
+      "oidc": {
+        "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+      }
+    },
+    "lastUsed": "2023-12-06T05:02:40.371Z"
+  },
+  "_id": "408be2a0-23d5-4e67-967e-a565eac7c8da"
+}

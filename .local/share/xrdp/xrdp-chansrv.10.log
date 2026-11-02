@@ -1,0 +1,5 @@
+[20261102-04:10:08] [CORE ] main: app started pid 2326(0x00000916)
+[20261102-04:10:08] [INFO ] main: DISPLAY env var set to :10.0
+[20261102-04:10:08] [INFO ] main: using DISPLAY 10
+[20261102-04:10:08] [INFO ] channel_thread_loop: thread start
+[20261102-04:10:09] [INFO ] Socket 12: AF_UNIX connection received

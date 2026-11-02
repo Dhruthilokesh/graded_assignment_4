@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Encoding=UTF-8
+Version=1.1
+Name=Eclipse IDE for Java Developers - 2022-12
+StartupWMClass=Eclipse
+Exec=/home/labuser/eclipse/java-2022-12/eclipse/eclipse
+Categories=Eclipse
+Icon=/home/labuser/eclipse/java-2022-12/eclipse/icon.xpm

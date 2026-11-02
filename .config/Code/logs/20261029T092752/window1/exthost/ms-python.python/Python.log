@@ -1,0 +1,16 @@
+2026-10-29 09:28:05.116 [info] Test server listening.
+2026-10-29 09:28:06.109 [info] Python interpreter path: /bin/python3.10
+2026-10-29 09:28:08.308 [info] Starting Pylance language server.
+2026-10-29 09:32:29.414 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/operator_overloading_example.py
+2026-10-29 09:35:47.218 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/operator_overloading_example.py
+2026-10-29 09:39:12.471 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/duck_typing_example.py
+2026-10-29 09:40:41.705 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/duck_typing_example.py
+2026-10-29 09:41:12.387 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/duck_typing_example.py
+2026-10-29 09:41:23.332 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/duck_typing_example.py
+2026-10-29 09:45:34.597 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overiding_example.py
+2026-10-29 09:46:39.322 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overiding_example.py
+2026-10-29 09:47:11.779 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overiding_example.py
+2026-10-29 09:49:59.249 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overloading_example.py
+2026-10-29 09:50:20.261 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overloading_example.py
+2026-10-29 09:50:50.035 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overloading_example.py
+2026-10-29 09:51:00.352 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/method_overloading_example.py

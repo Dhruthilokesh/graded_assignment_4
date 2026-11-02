@@ -1,0 +1,24 @@
+[20230215-12:13:07] [CORE ] main: app started pid 1528(0x000005f8)
+[20230215-12:13:07] [INFO ] main: DISPLAY env var set to :11.0
+[20230215-12:13:07] [INFO ] main: using DISPLAY 11
+[20230215-12:13:07] [INFO ] channel_thread_loop: thread start
+[20230215-12:13:08] [INFO ] Socket 12: AF_UNIX connection received
+[20230215-12:13:40] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:16:31] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:18:05] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:27:28] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:28:36] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:34:13] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:40:17] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:41:58] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:48:56] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:57:58] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-12:58:12] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:00:35] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:02:03] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:04:03] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:04:17] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:18:23] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:18:43] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:19:01] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20230215-13:23:24] [INFO ] term_signal_handler: got signal 15

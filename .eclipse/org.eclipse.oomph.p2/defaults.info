@@ -1,0 +1,4 @@
+#P2 clients store their default bundle pool locations here
+#Thu Feb 16 05:47:23 UTC 2023
+org.eclipse.oomph.setup.ui=/home/labuser/.p2/pool
+org.eclipse.oomph.setup.ui\:agent=/home/labuser/.p2

@@ -1,0 +1,14 @@
+2026-10-28 05:14:57.475 [info] update#setState idle
+2026-10-28 05:15:06.988 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:06.988 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:06.988 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:06.991 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:06.993 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:06.993 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:08.548 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:10.545 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:20.755 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-10-28 05:15:27.081 [info] update#setState checking for updates
+2026-10-28 05:15:27.088 [info] update#setState available for download
+2026-10-28 06:46:37.064 [error] ptyHost terminated unexpectedly with code 15
+2026-10-28 06:46:37.066 [warning] [UtilityProcess type: ptyHost, pid: 2244]: unable to kill the process

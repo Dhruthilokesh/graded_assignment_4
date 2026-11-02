@@ -1,0 +1,10 @@
+2026-10-30 07:19:48.026 [info] Test server listening.
+2026-10-30 07:19:48.041 [info] Python interpreter path: /bin/python3.10
+2026-10-30 07:19:51.122 [info] Starting Pylance language server.
+2026-10-30 07:23:11.866 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:24:29.423 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:25:22.310 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:25:48.180 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:26:33.273 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:27:00.435 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py
+2026-10-30 07:29:22.934 [info] Send text to terminal: /bin/python3.10 /home/labuser/Documents/abstraction_example.py

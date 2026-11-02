@@ -1,0 +1,14 @@
+2026-10-30 07:19:49.784 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2026-10-30 07:19:51.103 [info] [Info  - 7:19:50 AM] (2597) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2026-10-30 07:19:51.106 [info] [Info  - 7:19:51 AM] (2597) Server root directory: file:///home/labuser/.vscode/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2026-10-30 07:19:51.136 [info] [Info  - 7:19:51 AM] (2597) Starting service instance "<default>"
+2026-10-30 07:19:51.192 [info] [Info  - 7:19:51 AM] (2597) Setting pythonPath for service "<default>": "/bin/python3.10"
+2026-10-30 07:19:51.194 [info] [Info  - 7:19:51 AM] (2597) Setting environmentName for service "<default>": "3.10.13 (global)"
+2026-10-30 07:19:51.800 [info] [Info  - 7:19:51 AM] (2597) Assuming Python version 3.10
+2026-10-30 07:19:52.089 [info] [Info  - 7:19:52 AM] (2597) No source files found.
+2026-10-30 07:19:52.242 [info] [Info  - 7:19:52 AM] (2597) Background analysis(1) root directory: file:///home/labuser/.vscode/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2026-10-30 07:19:52.242 [info] [Info  - 7:19:52 AM] (2597) Background analysis(1) started
+2026-10-30 07:19:52.254 [info] [Info  - 7:19:52 AM] (2597) Setting pythonPath for service "<default>": "/bin/python3.10"
+2026-10-30 07:19:52.255 [info] [Info  - 7:19:52 AM] (2597) Setting environmentName for service "<default>": "3.10.13 (global)"
+2026-10-30 07:19:52.297 [info] [Info  - 7:19:52 AM] (2597) Assuming Python version 3.10
+2026-10-30 07:19:52.351 [info] [Info  - 7:19:52 AM] (2597) No source files found.

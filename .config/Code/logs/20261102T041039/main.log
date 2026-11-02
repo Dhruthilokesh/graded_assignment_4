@@ -1,0 +1,14 @@
+2026-11-02 04:10:41.699 [info] update#setState idle
+2026-11-02 04:10:51.227 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:51.228 [error] Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:51.228 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:51.231 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:51.231 [error] resolving shell environment failed Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:51.234 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:52.327 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:54.332 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:56.484 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:10:59.724 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+2026-11-02 04:11:11.208 [info] update#setState checking for updates
+2026-11-02 04:11:11.216 [info] update#setState available for download
+2026-11-02 04:16:27.865 [error] ptyHost was unable to resolve shell environment Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.

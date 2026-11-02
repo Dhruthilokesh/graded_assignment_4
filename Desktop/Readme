@@ -1,0 +1,25 @@
+Tools:
+
+1 Eciplse IDE
+2 MySQL 
+3 MySQL Workbench
+    username : root
+    password : Root123$
+4 Chrome
+5 Firefox
+6 maven
+7 Java 1.8
+8 Nodejs
+9 Angular
+10 Json Server
+11 Reactjs
+12 Express
+13 MongoDB and compass
+	To open mongodb-compass execute mongodb-compass in terminal
+14 Docker
+15 Docker compose
+16 flask
+  steps to activate env
+   1. mkdir flask_app && cd flask_app
+   2. source venv/bin/activate
+17 kubectl
