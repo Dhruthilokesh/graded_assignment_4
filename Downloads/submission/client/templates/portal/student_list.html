@@ -1,0 +1,24 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}Students{% endblock %}
+{% block heading %}<h1>Students</h1>{% endblock %}
+{% block actions %}<a class="btn btn-primary" href="{% url 'student-register' %}"><svg class="ico"><use href="#i-userplus"/></svg>Register student</a>{% endblock %}
+{% block main_attrs %}data-page="student-list"{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="toolbar">
+    <div class="field grow"><label for="stu-search">Search students</label>
+      <div class="input-icon"><svg class="ico"><use href="#i-search"/></svg><input id="stu-search" type="search" placeholder="Name or roll number" autocomplete="off"></div></div>
+    <div class="field"><label for="stu-dept">Department</label><select id="stu-dept"><option value="">All departments</option></select></div>
+    <div class="field"><label for="stu-status">Status</label>
+      <select id="stu-status"><option value="">All statuses</option><option>Active</option><option>Inactive</option><option>Graduated</option></select></div>
+  </div>
+  <p class="result-count" id="stu-count" aria-live="polite"></p>
+  <div class="table-wrap">
+    <table class="table stack">
+      <thead><tr><th>Roll number</th><th>Name</th><th>Email</th><th>Phone</th><th>Department</th><th>Course</th><th class="num">Percentage</th><th>Admitted</th><th>Status</th><th class="actions-col">Actions</th></tr></thead>
+      <tbody id="stu-body"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/students.js' %}"></script>{% endblock %}

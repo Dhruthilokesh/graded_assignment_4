@@ -1,0 +1,23 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}Department{% endblock %}
+{% block heading %}<h1>Department profile</h1>{% endblock %}
+{% block actions %}<a class="btn btn-ghost" href="{% url 'department-list' %}"><svg class="ico"><use href="#i-back"/></svg>Back to departments</a>{% endblock %}
+{% block main_attrs %}data-page="department-detail" data-id="{{ pk }}"{% endblock %}
+{% block content %}
+<div id="detail-state"></div>
+<div id="detail-body" hidden>
+  <section class="card profile-head">
+    <div class="avatar avatar-lg tone-blue" id="d-code" aria-hidden="true"></div>
+    <div class="profile-title"><h2 id="d-name"></h2><p class="muted" id="d-hod"></p><div id="d-badge"></div></div>
+    <div class="profile-actions"><a class="btn btn-primary" id="d-edit" href="#"><svg class="ico"><use href="#i-edit"/></svg>Edit</a><button class="btn btn-danger-outline" id="d-delete" type="button"><svg class="ico"><use href="#i-trash"/></svg>Delete</button></div>
+  </section>
+  <section class="card"><dl class="facts" id="d-facts"></dl></section>
+  <section class="card">
+    <div class="card-head"><h2>Students in this department</h2><span class="muted" id="d-count"></span></div>
+    <div class="table-wrap"><table class="table stack">
+      <thead><tr><th>Roll number</th><th>Name</th><th>Course</th><th class="num">Percentage</th><th>Status</th><th class="actions-col">Actions</th></tr></thead>
+      <tbody id="d-students"></tbody></table></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/department_detail.js' %}"></script>{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}{% if pk %}Edit department{% else %}Add department{% endif %}{% endblock %}
+{% block heading %}<h1>{% if pk %}Edit department{% else %}Add department{% endif %}</h1>{% endblock %}
+{% block main_attrs %}data-page="department-form" data-id="{{ pk }}"{% endblock %}
+{% block content %}
+<div id="form-state"></div>
+<form id="dept-form" class="card form" novalidate hidden>
+  <fieldset>
+    <legend>Department details</legend>
+    <div class="form-grid">
+      <div class="field"><label for="department_name">Department name <span class="req">*</span></label><input id="department_name" name="department_name" maxlength="100" required></div>
+      <div class="field"><label for="department_code">Department code <span class="req">*</span></label><input id="department_code" name="department_code" maxlength="10" required placeholder="e.g. CS"><small class="hint">Saved in uppercase. Letters, digits, - and _.</small></div>
+      <div class="field"><label for="hod_name">Head of department <span class="req">*</span></label><input id="hod_name" name="hod_name" maxlength="100" required></div>
+      <div class="field"><label for="established_date">Established date <span class="req">*</span></label><input id="established_date" name="established_date" type="date" required></div>
+      <div class="field span-2"><label for="description">Description</label><textarea id="description" name="description" rows="3"></textarea></div>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Contact and status</legend>
+    <div class="form-grid">
+      <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" required></div>
+      <div class="field"><label for="contact_number">Contact number <span class="req">*</span></label><input id="contact_number" name="contact_number" inputmode="numeric" maxlength="10" required placeholder="10 digits"></div>
+      <div class="field"><label for="is_active">Status</label><select id="is_active" name="is_active"><option value="true">Active</option><option value="false">Inactive</option></select><small class="hint">Only active departments can receive new students or transfers.</small></div>
+    </div>
+  </fieldset>
+  <div class="form-actions">
+    <a class="btn btn-ghost" href="{% url 'department-list' %}">Cancel</a>
+    <button class="btn btn-primary" type="submit" id="save-btn">Save department</button>
+  </div>
+</form>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/department_form.js' %}"></script>{% endblock %}

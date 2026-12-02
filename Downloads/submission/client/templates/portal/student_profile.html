@@ -1,0 +1,37 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}Student profile{% endblock %}
+{% block heading %}<h1>Student profile</h1>{% endblock %}
+{% block actions %}<a class="btn btn-ghost" href="{% url 'student-list' %}"><svg class="ico"><use href="#i-back"/></svg>Back to students</a>{% endblock %}
+{% block main_attrs %}data-page="student-profile" data-id="{{ pk }}"{% endblock %}
+{% block content %}
+<div id="detail-state"></div>
+<div id="detail-body" hidden>
+  <section class="card profile-head">
+    <div class="avatar avatar-lg tone-navy" id="p-initials" aria-hidden="true"></div>
+    <div class="profile-title"><h2 id="p-name"></h2><p class="muted" id="p-roll"></p><div id="p-badge"></div></div>
+    <div class="profile-actions"><a class="btn btn-primary" id="p-edit" href="#"><svg class="ico"><use href="#i-edit"/></svg>Edit</a><button class="btn btn-danger-outline" id="p-delete" type="button"><svg class="ico"><use href="#i-trash"/></svg>Delete</button></div>
+  </section>
+  <div class="grid-2">
+    <section class="card"><div class="card-head"><h2>Details</h2></div><dl class="facts" id="p-facts"></dl></section>
+    <div class="stack-col">
+      <section class="card">
+        <div class="card-head"><h2>Department</h2></div>
+        <p id="p-dept"></p>
+        <div id="p-dept-note"></div>
+        <div class="inline-form">
+          <div class="field grow"><label for="transfer-select">Transfer to</label><select id="transfer-select"></select></div>
+          <button class="btn btn-primary" id="transfer-btn" type="button"><svg class="ico"><use href="#i-repeat"/></svg>Transfer student</button>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-head"><h2>Enrolment status</h2></div>
+        <div class="inline-form">
+          <div class="field grow"><label for="status-select">Status</label><select id="status-select"><option>Active</option><option>Inactive</option><option>Graduated</option></select></div>
+          <button class="btn btn-primary" id="status-btn" type="button">Update status</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/student_profile.js' %}"></script>{% endblock %}

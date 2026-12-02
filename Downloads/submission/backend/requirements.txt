@@ -1,0 +1,8 @@
+Django>=6.0,<6.1
+djangorestframework>=3.16.1
+django-cors-headers>=4.7
+PyMySQL>=1.1
+cryptography>=42
+python-dotenv>=1.0
+# Optional (faster native driver). If installed it is used instead of PyMySQL:
+# mysqlclient>=2.2.1

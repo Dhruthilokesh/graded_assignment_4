@@ -1,0 +1,66 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}Dashboard{% endblock %}
+{% block heading %}<h1>Dashboard</h1>{% endblock %}
+{% block main_attrs %}data-page="dashboard"{% endblock %}
+{% block content %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-main">
+    <p class="hero-kicker" id="hero-sub">Loading live figures…</p>
+    <h2 id="hero-title"><span class="hero-number" id="hero-total" data-skeleton>—</span> students across <span id="hero-depts">—</span> departments</h2>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="{% url 'student-register' %}"><svg class="ico"><use href="#i-userplus"/></svg>Register student</a>
+      <a class="btn btn-outline-light" href="{% url 'department-add' %}"><svg class="ico"><use href="#i-plus"/></svg>Add department</a>
+    </div>
+  </div>
+  <div class="hero-split" aria-label="Student status split">
+    <div class="split-bar" id="split-bar" role="img" aria-label="Status distribution"></div>
+    <ul class="split-legend" id="split-legend"></ul>
+  </div>
+</section>
+
+<div id="dash-error" class="alert alert-error" role="alert" hidden></div>
+
+<section class="kpis" aria-label="Key figures">
+  <a class="kpi" href="{% url 'department-list' %}">
+    <span class="kpi-icon tone-blue"><svg class="ico"><use href="#i-building"/></svg></span>
+    <span class="kpi-body"><span class="kpi-label">Departments</span><span class="kpi-value" id="kpi-departments">—</span><span class="kpi-sub" id="kpi-departments-sub">&nbsp;</span></span>
+  </a>
+  <a class="kpi" href="{% url 'student-list' %}">
+    <span class="kpi-icon tone-navy"><svg class="ico"><use href="#i-users"/></svg></span>
+    <span class="kpi-body"><span class="kpi-label">Total students</span><span class="kpi-value" id="kpi-students">—</span><span class="kpi-sub" id="kpi-students-sub">&nbsp;</span></span>
+  </a>
+  <a class="kpi" href="{% url 'student-list' %}?status=Active">
+    <span class="kpi-icon tone-teal"><svg class="ico"><use href="#i-check"/></svg></span>
+    <span class="kpi-body"><span class="kpi-label">Active students</span><span class="kpi-value" id="kpi-active">—</span><span class="kpi-sub" id="kpi-active-sub">&nbsp;</span></span>
+  </a>
+  <a class="kpi" href="{% url 'student-list' %}?status=Inactive">
+    <span class="kpi-icon tone-amber"><svg class="ico"><use href="#i-x"/></svg></span>
+    <span class="kpi-body"><span class="kpi-label">Inactive students</span><span class="kpi-value" id="kpi-inactive">—</span><span class="kpi-sub" id="kpi-inactive-sub">&nbsp;</span></span>
+  </a>
+</section>
+
+<div class="grid-2">
+  <section class="card" aria-labelledby="bars-title">
+    <div class="card-head"><h2 id="bars-title">Students by department</h2><a class="link" href="{% url 'department-list' %}">Manage departments</a></div>
+    <ul class="bars" id="dept-bars"><li class="muted">Loading…</li></ul>
+  </section>
+  <section class="card" aria-labelledby="donut-title">
+    <div class="card-head"><h2 id="donut-title">Status breakdown</h2></div>
+    <div class="donut-wrap">
+      <div class="donut" id="donut" role="img" aria-label="Status breakdown chart"><div class="donut-hole"><strong id="donut-total">—</strong><span>students</span></div></div>
+      <ul class="donut-legend" id="donut-legend"></ul>
+    </div>
+  </section>
+</div>
+
+<section class="card" aria-labelledby="recent-title">
+  <div class="card-head"><h2 id="recent-title">Latest registrations</h2><a class="link" href="{% url 'student-list' %}">All students</a></div>
+  <div class="table-wrap">
+    <table class="table stack">
+      <thead><tr><th>Roll number</th><th>Student</th><th>Department</th><th>Admitted</th><th>Status</th></tr></thead>
+      <tbody id="recent-body"><tr><td colspan="5" class="muted">Loading…</td></tr></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/dashboard.js' %}"></script>{% endblock %}

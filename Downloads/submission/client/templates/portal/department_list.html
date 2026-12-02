@@ -1,0 +1,23 @@
+{% extends "portal/base.html" %}{% load static %}
+{% block title %}Departments{% endblock %}
+{% block heading %}<h1>Departments</h1>{% endblock %}
+{% block actions %}<a class="btn btn-primary" href="{% url 'department-add' %}"><svg class="ico"><use href="#i-plus"/></svg>Add department</a>{% endblock %}
+{% block main_attrs %}data-page="department-list"{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="toolbar">
+    <div class="field grow"><label for="dept-search">Search departments</label>
+      <div class="input-icon"><svg class="ico"><use href="#i-search"/></svg><input id="dept-search" type="search" placeholder="Name or code" autocomplete="off"></div></div>
+    <div class="field"><label for="dept-status">Status</label>
+      <select id="dept-status"><option value="">All departments</option><option value="true">Active</option><option value="false">Inactive</option></select></div>
+  </div>
+  <p class="result-count" id="dept-count" aria-live="polite"></p>
+  <div class="table-wrap">
+    <table class="table stack">
+      <thead><tr><th>Code</th><th>Department</th><th>Head of department</th><th>Email</th><th>Contact</th><th class="num">Students</th><th>Status</th><th class="actions-col">Actions</th></tr></thead>
+      <tbody id="dept-body"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/departments.js' %}"></script>{% endblock %}
